@@ -1,0 +1,42 @@
+# Project proposed plan and realization
+
+## Milestone 1: Data Preprocessing
+
+| Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dataset Download  |  Xuening & Yiren | March 15  | March 15  | :ok_hand: |
+| Data loading into Google Drive  |  Xuening | March 18  | March 18 | :ok_hand: |
+
+
+***
+
+## Milestone 2: The CAAE architecture - implementation and training
+
+| Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Encoder and Generator coding  | Yiren | March 22  |  | |
+| Discriminator for image and z  |  Xuening | March 22  | |  |
+| Training and testing code |  Yiren | March 25  | |  |
+| Hyperparameter tunning and overall training of the model|  Xuening & Yiren | March 28  | |  |
+
+
+***
+
+## Milestone 3: The GAN architecture - implementation and training
+
+| Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Encoder and Generator coding  | Xuening | March 30  |  | |
+| Discriminator coding |  Yiren | March 30  | |  |
+| Training and testing code |  Xuening | April 2  | |  |
+| Hyperparameter tunning and overall training of the model|  Xuening & Yiren | April 2  | |  |
+
+
+***
+
+## Milestone 4: Housekeeping for the project
+
+| Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Presentation slides preparation  | Xuening & Yiren | April 2|  | |
+| Presentation recording |  Xuening & Yiren | April 4  | |  |
