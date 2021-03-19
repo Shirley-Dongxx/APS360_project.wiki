@@ -14,6 +14,7 @@
 
 | Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dataset loading and checking  | Xuening | March 19  | March 19  | :ok_hand: |
 | Encoder and Generator coding  | Yiren | March 22  |  | |
 | Discriminator for image and z  |  Xuening | March 22  | |  |
 | Training and testing code |  Yiren | March 25  | |  |
@@ -26,6 +27,7 @@
 
 | Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Dataset loading and checking  | Xuening | March 19  | March 19  | :ok_hand: |
 | Encoder and Generator coding  | Xuening | March 30  |  | |
 | Discriminator coding |  Yiren | March 30  | |  |
 | Training and testing code |  Xuening | April 2  | |  |
