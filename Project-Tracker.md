@@ -15,9 +15,9 @@
 | Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Dataset loading and checking  | Xuening | March 19  | March 19  | :ok_hand: |
-| Encoder and Generator coding  | Yiren | March 22  |  | |
-| Discriminator for image and z  |  Xuening | March 22  | |  |
-| Training and testing code |  Yiren | March 25  | |  |
+| Encoder and Generator coding  | Yiren | March 22  | March 20  | |
+| Discriminator for image and z  |  Xuening | March 22  | March 20|  |
+| Training and testing code |  Yiren | March 25  | March 20 |  |
 | Hyperparameter tunning and overall training of the model|  Xuening & Yiren | March 28  | |  |
 
 
