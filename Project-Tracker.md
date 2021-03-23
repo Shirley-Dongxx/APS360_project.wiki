@@ -42,3 +42,4 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Presentation slides preparation  | Xuening & Yiren | April 2|  | |
 | Presentation recording |  Xuening & Yiren | April 4  | |  |
+| Final Report|  Xuening & Yiren | April 9  | |  |
