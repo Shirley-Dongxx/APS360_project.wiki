@@ -6,8 +6,12 @@
 * The dataset provider actually offers a set of images that have been cropped with a 40% face margin. We will directly use this dataset to save time.
 * Many of the images obtained from the dataset are invalid. Some of them are broken during the unzip process, some of them contain no face or more than one face without a clear indication of which face is recorded as the label. 
 * Since we are using the celebrity dataset, the actual age distribution of the images is biased since there are few images of kids with age ranging from 0-10
+* The originally proposed dataset has a fatal issue relating to the alignment of faces. The eyes, noses and mouths of the portrayed celebrity are not on the same line, making the learned features a mixture of organs.
+* For better training, we decided to invest another set of facial images, the "UTKFace aligned & cropped" dataset. Within this set, the data are more evenly distributed among different age labels and the organs are aligned with the same line. The original Wiki dataset will be used for testing purposes.
 
 ## CAAE Architecture
+
+* The convoluted architecture contains multiple layers and a large number of weights. The training time for one epoch usually lasts more than 10 minutes making the training process time exhaustive.
 
 ## GAN Architecture
 
