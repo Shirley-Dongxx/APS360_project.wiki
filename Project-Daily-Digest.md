@@ -1,5 +1,3 @@
-# Milestone 1 & 2
-
 ## March
 
 March 20/21:
