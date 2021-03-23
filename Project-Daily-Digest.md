@@ -10,3 +10,4 @@ March 22:
 * **Individual: Project Progress Report Due**
 * Changed to a new dataset - UTKFace with aligned images
 * Finished 5 rounds of training and obtained better quality generated images
+* Working on hyperparameters
