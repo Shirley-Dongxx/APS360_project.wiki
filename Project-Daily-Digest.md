@@ -11,3 +11,10 @@ March 22:
 * Changed to a new dataset - UTKFace with aligned images
 * Finished 5 rounds of training and obtained better quality generated images
 * Working on hyperparameters
+
+March 25:
+* Started a version of simplest GAN
+
+March 28:
+* Finished the training for CAAE
+* Started a version of GAN with CycleGAN
