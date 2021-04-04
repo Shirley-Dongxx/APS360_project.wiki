@@ -24,6 +24,8 @@ March 29 - April 1:
 * Constantly training on our models
 * The bumpy losses of GAN made it hard to tune and the results obtained are not satisfying
 
+## April
+
 April 2:
 * Started working on the presentation slides
 * Finalized the choices of hyperparameters and decided on the models for demoing
