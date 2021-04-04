@@ -18,6 +18,7 @@ March 25:
 March 28:
 * Finished the training for CAAE
 * Started a version of GAN with CycleGAN
+* Finished the training and loss codes
 
 March 29 - April 1:
 * Constantly training on our models
