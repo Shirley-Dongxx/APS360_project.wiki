@@ -28,10 +28,10 @@
 | Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Dataset loading and checking  | Xuening | March 19  | March 19  | :ok_hand: |
-| Encoder and Generator coding  | Xuening | March 30  | March 29 | |
-| Discriminator coding |  Yiren | March 30  | March 28|  |
-| Training and testing code |  Xuening | April 2  | March 29|  |
-| Hyperparameter tunning and overall training of the model|  Xuening & Yiren | April 2  | |  |
+| Encoder and Generator coding  | Xuening | March 30  | March 29 | :ok_hand:|
+| Discriminator coding |  Yiren | March 30  | March 28| :ok_hand: |
+| Training and testing code |  Xuening | April 2  | March 29| :ok_hand: |
+| Hyperparameter tunning and overall training of the model|  Xuening & Yiren | April 2  | April 2| :ok_hand:|
 
 
 ***
@@ -40,6 +40,6 @@
 
 | Part name  |  Person Responsible | Proposed Due Date | Actual Finished date | Checkmark |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Presentation slides preparation  | Xuening & Yiren | April 2|  | |
-| Presentation recording |  Xuening & Yiren | April 4  | |  |
+| Presentation slides preparation  | Xuening & Yiren | April 2| April 2 |:ok_hand: |
+| Presentation recording |  Xuening & Yiren | April 4  | April 2 | :ok_hand: |
 | Final Report|  Xuening & Yiren | April 9  | |  |
