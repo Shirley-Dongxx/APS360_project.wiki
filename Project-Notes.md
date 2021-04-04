@@ -13,9 +13,11 @@
 
 * The convoluted architecture contains multiple layers and a large number of weights. The training time for one epoch usually lasts more than 10 minutes making the training process time exhaustive.
 * The structure has a clear change to the input image but the change in ages is not significant. The regression has a better performance than progression since we have more images within the lower age range.
+* After adjusting the number of images within each label set, the actual realization of progression and regression is much better than before.
 
 ## GAN Architecture
 
 * Have started building both a simple GAN and a CycleGAN. The CycleGAN structure seems to be complicated and takes a large portion of the memory. Keeping running out of CUDA memory.TAT
+* The results generated from GAN are much clearer than CAAE. But the images have minor differences from the input, some of the wrinkles are deepening but only limited to a number of images.
 
 ## Other events
